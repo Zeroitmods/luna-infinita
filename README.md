@@ -8,8 +8,6 @@
 
 Este repositorio tiene **solo el kit de parches**: no hay ninguna ROM, ni ficheros del juego, ni modelos ni ficheros del mod Expansion. Tú pones tu propio volcado del juego y tu copia del mod, y el kit monta el hack en tu PC. Es gratis y lo seguirá siendo.
 
-> **Aviso de IA:** este hack se ha hecho con ayuda de IA generativa (código de las herramientas, scripts de eventos, textos y traducciones).
-
 ### Qué trae
 
 - **Generaciones 1 a 9 capturables, repartidas por Alola.** Especies nuevas en la hierba, el agua y las llamadas de auxilio (SOS) de las cuatro islas. Tras la Liga aparecen más: las 20 especies paradoja, iniciales de otras regiones, Gible, Vanillite y los iniciales de Alola.
@@ -87,6 +85,8 @@ El 18-11-2026 pedimos permiso al autor del mod Expansion por mensaje privado en 
 
 Pokémon es una marca registrada de Nintendo, Game Freak y The Pokémon Company. Este es un proyecto de fans, gratuito y sin ánimo de lucro, sin relación con ellos. No se reparte ninguna ROM ni ningún fichero del juego: hace falta tu propio cartucho original.
 
+Hecho con ayuda de herramientas de IA.
+
 ---
 
 ## English
@@ -94,8 +94,6 @@ Pokémon es una marca registrada de Nintendo, Game Freak y The Pokémon Company.
 **Infinite Moon** (Luna Infinita) is a fan-made hack of **Pokémon Ultra Moon** (3DS) by **ZeroitMods**. It builds on the **USUM Expansion** mod and adds catchable species from generations 1 to 9 across Alola, a Pokédex up to No. 1025 and a **post-game second round** of much harder rematches.
 
 This repository holds **only the patch kit**: there is no ROM here, no game files, and no models or files from the Expansion mod. You provide your own game dump and your own copy of the mod, and the kit builds the hack on your PC. It is free and will stay free.
-
-> **AI notice:** this hack was made with the help of generative AI (tool code, event scripts, texts and translations).
 
 ### Features
 
@@ -177,3 +175,5 @@ On 18 November 2026 we asked the Expansion mod's author for permission, by priva
 ### Legal notice
 
 Pokémon is a trademark of Nintendo, Game Freak and The Pokémon Company. This is a free, non-profit fan project with no connection to them. No ROM or game file is distributed: you need your own original cartridge.
+
+Made with the help of AI tools.

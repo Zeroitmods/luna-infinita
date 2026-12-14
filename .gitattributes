@@ -1,0 +1,4 @@
+# Sin conversión de finales de línea: los ficheros van tal cual los comprueba el kit
+* -text
+*.xdelta binary
+*.png binary

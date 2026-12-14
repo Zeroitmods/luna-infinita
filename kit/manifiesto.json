@@ -1,0 +1,1722 @@
+{
+ "nombre": "Pokémon Luna Infinita",
+ "autor": "ZeroitMods",
+ "juego": {
+  "nombre": "Pokémon Ultraluna",
+  "title_id": "00040000001B5100",
+  "version": "1.0"
+ },
+ "mod_base": {
+  "nombre": "Pokémon USUM Expansion",
+  "commit": "596e6b9a09ef74ded99452f1470a92cbc905d362",
+  "carpeta": "UltraMoon_ExpansionNoModelAndEncounterFile",
+  "modelos": "fichero de modelos v1.42 (el «4» que va en romfs/a/0/9/4)"
+ },
+ "formato": 2,
+ "version": "Luna Infinita 0.2",
+ "fecha": "2026-11-17",
+ "xdelta3": {
+  "version": "3.2.2",
+  "codificar": "-e -9 -B <ventana> -s <base o intermedio de la receta>"
+ },
+ "excepciones_literales": {},
+ "ficheros": [
+  {
+   "ruta": "README.txt",
+   "origen": "mod",
+   "base": {
+    "sha256": "1c4e158f44a611a93f29b14c45151e34229d28c310617caac7db4e8b13f34886",
+    "tamano": 5424
+   },
+   "resultado": {
+    "sha256": "1c4e158f44a611a93f29b14c45151e34229d28c310617caac7db4e8b13f34886",
+    "tamano": 5424
+   }
+  },
+  {
+   "ruta": "SpritesCredits/Credits.txt",
+   "origen": "mod",
+   "base": {
+    "sha256": "bf245472f0b7f43724c0be1b8df8a1609532ad6aaab11c2f600ea8558e01564a",
+    "tamano": 33
+   },
+   "resultado": {
+    "sha256": "bf245472f0b7f43724c0be1b8df8a1609532ad6aaab11c2f600ea8558e01564a",
+    "tamano": 33
+   }
+  },
+  {
+   "ruta": "exefs/code.bin",
+   "origen": "parche_mod",
+   "base": {
+    "sha256": "c3a3d7647db2e8fac854d2c5f8f938bc3b2648961c5d980d9af8d7abe28d9317",
+    "tamano": 5914624
+   },
+   "resultado": {
+    "sha256": "eff313bebc9edd50b9a7753d7e17259afe7043418a49aacdbeea8cebc3ed217c",
+    "tamano": 5914624
+   },
+   "parche": {
+    "fichero": "exefs_code.bin.xdelta",
+    "sha256": "1a5f762d7870d49b61dc3c0d8ad436da1f23a9f9a7a45573fccd0d28159ec5f0",
+    "tamano": 785,
+    "ventana": 8388608
+   },
+   "medida": {
+    "literales": 279,
+    "copia_base": 5914188,
+    "copia_resultado": 157
+   }
+  },
+  {
+   "ruta": "romfs/Bag.cro",
+   "origen": "mod",
+   "base": {
+    "sha256": "cc04561772739cac85a728a5fa2aac49925144bdf039f8da836d94a98b02a8ea",
+    "tamano": 139264
+   },
+   "resultado": {
+    "sha256": "cc04561772739cac85a728a5fa2aac49925144bdf039f8da836d94a98b02a8ea",
+    "tamano": 139264
+   }
+  },
+  {
+   "ruta": "romfs/Battle.cro",
+   "origen": "mod",
+   "base": {
+    "sha256": "af995142eafdaf6bd19cded91d5d5c7e8435840e8144ddfbad71c7ca1f12c845",
+    "tamano": 1425408
+   },
+   "resultado": {
+    "sha256": "af995142eafdaf6bd19cded91d5d5c7e8435840e8144ddfbad71c7ca1f12c845",
+    "tamano": 1425408
+   }
+  },
+  {
+   "ruta": "romfs/Box.cro",
+   "origen": "mod",
+   "base": {
+    "sha256": "d75c2e1c2dc78f5a278b8e279d5674035bbf98f775f328745dbc450442ea3058",
+    "tamano": 270336
+   },
+   "resultado": {
+    "sha256": "d75c2e1c2dc78f5a278b8e279d5674035bbf98f775f328745dbc450442ea3058",
+    "tamano": 270336
+   }
+  },
+  {
+   "ruta": "romfs/Finder.cro",
+   "origen": "mod",
+   "base": {
+    "sha256": "d300efdf0581858d14b2521665957b772212650c56e106232113c9c9430bdc16",
+    "tamano": 73728
+   },
+   "resultado": {
+    "sha256": "d300efdf0581858d14b2521665957b772212650c56e106232113c9c9430bdc16",
+    "tamano": 73728
+   }
+  },
+  {
+   "ruta": "romfs/FinderStudioCapture.cro",
+   "origen": "mod",
+   "base": {
+    "sha256": "48d8a2d14ffc294c84847f11cf7642326afe8598aa09a5f93444d56237a92d1a",
+    "tamano": 172032
+   },
+   "resultado": {
+    "sha256": "48d8a2d14ffc294c84847f11cf7642326afe8598aa09a5f93444d56237a92d1a",
+    "tamano": 172032
+   }
+  },
+  {
+   "ruta": "romfs/FinderStudioDecoration.cro",
+   "origen": "mod",
+   "base": {
+    "sha256": "846030ab8fa65c71dc0584c1cbe971e884b695b45e157bb8e3fd58591271308b",
+    "tamano": 77824
+   },
+   "resultado": {
+    "sha256": "846030ab8fa65c71dc0584c1cbe971e884b695b45e157bb8e3fd58591271308b",
+    "tamano": 77824
+   }
+  },
+  {
+   "ruta": "romfs/FinderStudioViewer.cro",
+   "origen": "mod",
+   "base": {
+    "sha256": "b8f02cb46d52325dabd69e1d6ee40728889d5fbed9de1ff3bbef4e9c7d397ee6",
+    "tamano": 102400
+   },
+   "resultado": {
+    "sha256": "b8f02cb46d52325dabd69e1d6ee40728889d5fbed9de1ff3bbef4e9c7d397ee6",
+    "tamano": 102400
+   }
+  },
+  {
+   "ruta": "romfs/MyAlbum.cro",
+   "origen": "mod",
+   "base": {
+    "sha256": "842be7395574ae3353a1292056aea9b17ad449dfcfe12d5877d755960e30b1f1",
+    "tamano": 73728
+   },
+   "resultado": {
+    "sha256": "842be7395574ae3353a1292056aea9b17ad449dfcfe12d5877d755960e30b1f1",
+    "tamano": 73728
+   }
+  },
+  {
+   "ruta": "romfs/Status.cro",
+   "origen": "mod",
+   "base": {
+    "sha256": "c149f4fe615653d04806dd88db571556590ab64850d290f25744c2b3b0831a99",
+    "tamano": 102400
+   },
+   "resultado": {
+    "sha256": "c149f4fe615653d04806dd88db571556590ab64850d290f25744c2b3b0831a99",
+    "tamano": 102400
+   }
+  },
+  {
+   "ruta": "romfs/Zukan.cro",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "4379b5ded401e67e8a8bf58142de8b17c659904d4d6b1646c5c0c4299ee29d4f",
+    "tamano": 303104
+   },
+   "resultado": {
+    "sha256": "f369deed843f3916cf5d4a8ad48849914166cbfb6edd8315f162b88c85aa850b",
+    "tamano": 303104
+   },
+   "parche": {
+    "fichero": "romfs_Zukan.cro.xdelta",
+    "sha256": "355a261618d663e429f036497cff7ba39f6cb041616632dd987ce246843fbabc",
+    "tamano": 433,
+    "ventana": 1048576
+   },
+   "medida": {
+    "literales": 73,
+    "copia_base": 303031,
+    "copia_resultado": 0
+   }
+  },
+  {
+   "ruta": "romfs/a/0/1/1",
+   "origen": "mod",
+   "base": {
+    "sha256": "c04186f419be5b12770f6d7ec3f30848753814661e9bcdb8465d4af65586a513",
+    "tamano": 40624
+   },
+   "resultado": {
+    "sha256": "c04186f419be5b12770f6d7ec3f30848753814661e9bcdb8465d4af65586a513",
+    "tamano": 40624
+   }
+  },
+  {
+   "ruta": "romfs/a/0/1/2",
+   "origen": "mod",
+   "base": {
+    "sha256": "6a2c39a06aacc2fafbfb26f1d5ba7a50e58698afdf3c57276e061b4b1a99e555",
+    "tamano": 39948
+   },
+   "resultado": {
+    "sha256": "6a2c39a06aacc2fafbfb26f1d5ba7a50e58698afdf3c57276e061b4b1a99e555",
+    "tamano": 39948
+   }
+  },
+  {
+   "ruta": "romfs/a/0/1/3",
+   "origen": "mod",
+   "base": {
+    "sha256": "e3bbbd1529fbda38d096031af457a77ebfe5a5eca23df66d807c91f5a3205344",
+    "tamano": 117136
+   },
+   "resultado": {
+    "sha256": "e3bbbd1529fbda38d096031af457a77ebfe5a5eca23df66d807c91f5a3205344",
+    "tamano": 117136
+   }
+  },
+  {
+   "ruta": "romfs/a/0/1/4",
+   "origen": "parche_mod",
+   "base": {
+    "sha256": "e86c333786207567e02bd9f2bbd0f7327b8345e496524ac023d21f4389e37ecb",
+    "tamano": 111792
+   },
+   "resultado": {
+    "sha256": "c2546007814f39e622bf6f19c5da59c345186ee8fe140b78580e8e1ecd1fa37c",
+    "tamano": 111792
+   },
+   "parche": {
+    "fichero": "romfs_a_0_1_4.xdelta",
+    "sha256": "4d728032c071d82a3514a92acb00a9a227a5a5c200a4cc83732b93e87d7573ce",
+    "tamano": 1021,
+    "ventana": 1048576
+   },
+   "medida": {
+    "literales": 7398,
+    "copia_base": 103874,
+    "copia_resultado": 520
+   }
+  },
+  {
+   "ruta": "romfs/a/0/1/5",
+   "origen": "mod",
+   "base": {
+    "sha256": "209986550c1964c02ac21d1bbf7f3f398c27aa1ed057388584a926c3448cb778",
+    "tamano": 47952
+   },
+   "resultado": {
+    "sha256": "209986550c1964c02ac21d1bbf7f3f398c27aa1ed057388584a926c3448cb778",
+    "tamano": 47952
+   }
+  },
+  {
+   "ruta": "romfs/a/0/1/7",
+   "origen": "parche_mod",
+   "base": {
+    "sha256": "1e8ecc34102a85f9640f99346564d54cea5edef5635f1ad5a9f4498a552dff74",
+    "tamano": 250132
+   },
+   "resultado": {
+    "sha256": "d520d3c1d9a94977b78b100f2e6163bce81ea00736534f6c31688c819dc28e75",
+    "tamano": 250132
+   },
+   "parche": {
+    "fichero": "romfs_a_0_1_7.xdelta",
+    "sha256": "83d5040b3658f0badc7e9953fb355ed8e8eeef20bb2ee5d885f69ceb581b4ffc",
+    "tamano": 900,
+    "ventana": 1048576
+   },
+   "medida": {
+    "literales": 184,
+    "copia_base": 220809,
+    "copia_resultado": 29139
+   }
+  },
+  {
+   "ruta": "romfs/a/0/1/8",
+   "origen": "mod",
+   "base": {
+    "sha256": "aa6f99b2560a0e0945a7f5cd490102abb01366d0b1a5a534c66a3675c4270236",
+    "tamano": 26768
+   },
+   "resultado": {
+    "sha256": "aa6f99b2560a0e0945a7f5cd490102abb01366d0b1a5a534c66a3675c4270236",
+    "tamano": 26768
+   }
+  },
+  {
+   "ruta": "romfs/a/0/1/9",
+   "origen": "mod",
+   "base": {
+    "sha256": "7f9f8abb61a91d5a29f32df8dea5e0042bec49c972f04be355d3eb8b13e6fc80",
+    "tamano": 57416
+   },
+   "resultado": {
+    "sha256": "7f9f8abb61a91d5a29f32df8dea5e0042bec49c972f04be355d3eb8b13e6fc80",
+    "tamano": 57416
+   }
+  },
+  {
+   "ruta": "romfs/a/0/2/0",
+   "origen": "mod",
+   "base": {
+    "sha256": "b17d38a1f4e1731f09b5370c4318ad854251eab928201a6a40b3dc85d415070b",
+    "tamano": 1116
+   },
+   "resultado": {
+    "sha256": "b17d38a1f4e1731f09b5370c4318ad854251eab928201a6a40b3dc85d415070b",
+    "tamano": 1116
+   }
+  },
+  {
+   "ruta": "romfs/a/0/3/0",
+   "origen": "parche_mod",
+   "base": {
+    "sha256": "057fb65f6eae42bfe0cc5b259e89e6f8b4af534c88a06dc32c6d2162b8b821d1",
+    "tamano": 2863488
+   },
+   "resultado": {
+    "sha256": "332ced2cdbfa0c1b68edc99ce90916d902a8c43e653813867d2ed0194e7e70f5",
+    "tamano": 3024712
+   },
+   "parche": {
+    "fichero": "romfs_a_0_3_0.xdelta",
+    "sha256": "9e629366565bc399f0a164f711ab37985643b1ae1c5439154099b2b957ed937c",
+    "tamano": 167136,
+    "ventana": 4194304
+   },
+   "medida": {
+    "literales": 159327,
+    "copia_base": 2813717,
+    "copia_resultado": 51668
+   }
+  },
+  {
+   "ruta": "romfs/a/0/3/1",
+   "origen": "parche_mod",
+   "base": {
+    "sha256": "b7d655b0ca8b358bb713d5be3e3703b0b9e12ab32992e61e87f0d8b74f98a1de",
+    "tamano": 2879016
+   },
+   "resultado": {
+    "sha256": "529904f2e71ed22b5edc20b8767bbad4248eaba5975d098d2278f57041acde0a",
+    "tamano": 3018760
+   },
+   "parche": {
+    "fichero": "romfs_a_0_3_1.xdelta",
+    "sha256": "8d54eb97aaae1ce8fa2b176dcf12fb9c969c02ee25fcc4a7ce6016aac6244761",
+    "tamano": 148824,
+    "ventana": 4194304
+   },
+   "medida": {
+    "literales": 139526,
+    "copia_base": 2828807,
+    "copia_resultado": 50427
+   }
+  },
+  {
+   "ruta": "romfs/a/0/3/2",
+   "origen": "parche_mod",
+   "base": {
+    "sha256": "5172eecb62d1273dec5dcead3d81186858448415a6a878287edd6cbb4b7f192e",
+    "tamano": 2946792
+   },
+   "resultado": {
+    "sha256": "62d8161564d118d6b422d19eed53c4cb788d2fca46498707439f834aba4b3015",
+    "tamano": 3275500
+   },
+   "parche": {
+    "fichero": "romfs_a_0_3_2.xdelta",
+    "sha256": "e6e60bafa74b4e2f1c71b459b718b125692f8ea8df0c37dde2f7222cb95997fd",
+    "tamano": 289361,
+    "ventana": 4194304
+   },
+   "medida": {
+    "literales": 281188,
+    "copia_base": 2914222,
+    "copia_resultado": 80090
+   }
+  },
+  {
+   "ruta": "romfs/a/0/3/3",
+   "origen": "parche_mod",
+   "base": {
+    "sha256": "b6586fe0fdbcf6daefcc9d42e402de024416067083b0a16d07416863acdeb66b",
+    "tamano": 3163792
+   },
+   "resultado": {
+    "sha256": "7555dcfbb7575b9da8012787ebfd9a953f34c15e67ee9cfe2b53156ef3501a46",
+    "tamano": 3533820
+   },
+   "parche": {
+    "fichero": "romfs_a_0_3_3.xdelta",
+    "sha256": "3064031700ec898fb52e4c6e40b034b0ca60adf32ab3272043568584f584a57a",
+    "tamano": 320402,
+    "ventana": 4194304
+   },
+   "medida": {
+    "literales": 311678,
+    "copia_base": 3130708,
+    "copia_resultado": 91434
+   }
+  },
+  {
+   "ruta": "romfs/a/0/3/4",
+   "origen": "parche_mod",
+   "base": {
+    "sha256": "fff9ffee0ff100ccdb17b1a0d8bed9c25a05fe8294729077d792d42296b957dd",
+    "tamano": 3091932
+   },
+   "resultado": {
+    "sha256": "760abacc144daa3cc525a73e755348a0e15b28e4ce45c9ea67132afd392304e4",
+    "tamano": 3446412
+   },
+   "parche": {
+    "fichero": "romfs_a_0_3_4.xdelta",
+    "sha256": "5dcff2f772a794c5db000c3721ee607e42c39c91cba552d11f674b7771c769be",
+    "tamano": 307536,
+    "ventana": 4194304
+   },
+   "medida": {
+    "literales": 301546,
+    "copia_base": 3056915,
+    "copia_resultado": 87951
+   }
+  },
+  {
+   "ruta": "romfs/a/0/3/5",
+   "origen": "parche_mod",
+   "base": {
+    "sha256": "14bc7c930dff77c341d8a1bcc3ae5898aa5eb99bee4cf7ff894023305bbce62f",
+    "tamano": 3195524
+   },
+   "resultado": {
+    "sha256": "a5b40dd464ee8db28250d937b8db7944f5739b358fa6d2da9dc7e200ac8c2f2a",
+    "tamano": 3561920
+   },
+   "parche": {
+    "fichero": "romfs_a_0_3_5.xdelta",
+    "sha256": "81ff1a098bddbb0feb88beb50c6a243083b669d2cb96ad66d2e0e54fb40174cd",
+    "tamano": 317148,
+    "ventana": 4194304
+   },
+   "medida": {
+    "literales": 307454,
+    "copia_base": 3167926,
+    "copia_resultado": 86540
+   }
+  },
+  {
+   "ruta": "romfs/a/0/3/6",
+   "origen": "parche_mod",
+   "base": {
+    "sha256": "a28c6f7a78e42e98315d0d90e40d96c56ba8d335db4faf43fe81c1571046310e",
+    "tamano": 3146080
+   },
+   "resultado": {
+    "sha256": "faa6cd07709bb4c53833deac6924012f6d46790cc26efec026f25463ea1f4585",
+    "tamano": 3497312
+   },
+   "parche": {
+    "fichero": "romfs_a_0_3_6.xdelta",
+    "sha256": "86af4ab47abcc21afd91d10f0579ff49c25e0d0b72b30b54c6537223f7da787e",
+    "tamano": 304023,
+    "ventana": 4194304
+   },
+   "medida": {
+    "literales": 296725,
+    "copia_base": 3114031,
+    "copia_resultado": 86556
+   }
+  },
+  {
+   "ruta": "romfs/a/0/3/7",
+   "origen": "parche_mod",
+   "base": {
+    "sha256": "138972f0e2fe27b8de3a100dfd27bb5c1c14935e6a74774625e18111466a6d30",
+    "tamano": 1600656
+   },
+   "resultado": {
+    "sha256": "012538e014b393e14f4c29f25278e6ffdff8551d1601903467595d8bd6ce5c16",
+    "tamano": 1762272
+   },
+   "parche": {
+    "fichero": "romfs_a_0_3_7.xdelta",
+    "sha256": "37e5bc92fc3c254e63089de226b533deb24e942cd1944866e718b3c590004556",
+    "tamano": 171506,
+    "ventana": 2097152
+   },
+   "medida": {
+    "literales": 160674,
+    "copia_base": 1556915,
+    "copia_resultado": 44683
+   }
+  },
+  {
+   "ruta": "romfs/a/0/3/8",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "81836724f796f93fc44c1340c5d5559613299fd4b665b6ca5fcbee6347d81d00",
+    "tamano": 1304840
+   },
+   "resultado": {
+    "sha256": "0d89c68d40da2118a731e8bd35390e0a4a8cfde9a73f99082e407d15274621c9",
+    "tamano": 1421472
+   },
+   "parche": {
+    "fichero": "romfs_a_0_3_8.xdelta",
+    "sha256": "6c229b20fc8fbba53e4624a0f0cc3dac965cd59703527b387186f3594f1a41c9",
+    "tamano": 128311,
+    "ventana": 2097152
+   },
+   "medida": {
+    "literales": 115760,
+    "copia_base": 1256822,
+    "copia_resultado": 48890
+   }
+  },
+  {
+   "ruta": "romfs/a/0/3/9",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "379f315e8aca6209240b27efe1d77de9c199d2330309f6963136eb08bac4d9a4",
+    "tamano": 1312068
+   },
+   "resultado": {
+    "sha256": "1a712c8d25f53bf69c6dd4bf085db4668c23577f5b3861f74ada1c1e253967b9",
+    "tamano": 1428040
+   },
+   "parche": {
+    "fichero": "romfs_a_0_3_9.xdelta",
+    "sha256": "ceae8f38974574f8a3adda54493f7cc0355f7b148c5adc005b6803ed1cebee0b",
+    "tamano": 127449,
+    "ventana": 2097152
+   },
+   "medida": {
+    "literales": 114826,
+    "copia_base": 1265536,
+    "copia_resultado": 47678
+   }
+  },
+  {
+   "ruta": "romfs/a/0/4/2",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "5c6b30a39d371e01b6823b5d05a996aa28842c25d03ab3c434e6d3327e39fa38",
+    "tamano": 2557648
+   },
+   "resultado": {
+    "sha256": "0b62d331f5367cd3b281c9b5c951f23d7d192c188b03caa35a86329aa3745a22",
+    "tamano": 2591972
+   },
+   "parche": {
+    "fichero": "romfs_a_0_4_2.xdelta",
+    "sha256": "9fd4332e41121ad7bdb0a189bd43306709b1895cd6bcc6ce112552c3f5c8f707",
+    "tamano": 23411,
+    "ventana": 4194304
+   },
+   "medida": {
+    "literales": 14628,
+    "copia_base": 2558169,
+    "copia_resultado": 19175
+   }
+  },
+  {
+   "ruta": "romfs/a/0/4/6",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "bbee8c752b74007a767f437ce484171e72553c25bac35b8eff3a92fe676d0774",
+    "tamano": 2727404
+   },
+   "resultado": {
+    "sha256": "d1d7a6ec06c3750131b373de252ecc0addb8ad9b7573752742b314cf52144dc9",
+    "tamano": 2767024
+   },
+   "parche": {
+    "fichero": "romfs_a_0_4_6.xdelta",
+    "sha256": "526e966e9c135faf27864cb4196f5b2e9b8dbe3a81e9456a972a5e8db19807a2",
+    "tamano": 25974,
+    "ventana": 4194304
+   },
+   "medida": {
+    "literales": 15740,
+    "copia_base": 2730904,
+    "copia_resultado": 20380
+   }
+  },
+  {
+   "ruta": "romfs/a/0/6/1",
+   "origen": "mod",
+   "base": {
+    "sha256": "af0f8990b0ede90217f4f1e88f871bcf58e05d2cd36c968d091f6ba2478c9213",
+    "tamano": 310268
+   },
+   "resultado": {
+    "sha256": "af0f8990b0ede90217f4f1e88f871bcf58e05d2cd36c968d091f6ba2478c9213",
+    "tamano": 310268
+   }
+  },
+  {
+   "ruta": "romfs/a/0/6/2",
+   "origen": "mod",
+   "base": {
+    "sha256": "03de7db675ebbae011f1768ed1e1b67f868cd0d87fbdb2686f57c54ce539d32b",
+    "tamano": 642576
+   },
+   "resultado": {
+    "sha256": "03de7db675ebbae011f1768ed1e1b67f868cd0d87fbdb2686f57c54ce539d32b",
+    "tamano": 642576
+   }
+  },
+  {
+   "ruta": "romfs/a/0/7/3",
+   "origen": "mod",
+   "base": {
+    "sha256": "173e817b152f38236089c66cc3c2b570b0b37a1681dd9c92c86628dd2aba5f9f",
+    "tamano": 26820752
+   },
+   "resultado": {
+    "sha256": "173e817b152f38236089c66cc3c2b570b0b37a1681dd9c92c86628dd2aba5f9f",
+    "tamano": 26820752
+   }
+  },
+  {
+   "ruta": "romfs/a/0/8/3",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "5ac1dbcb2cfd2d2598ded7c2fe0f8962d3ae8cd0d5abf95e5cc599e3a42155ca",
+    "tamano": 483096584
+   },
+   "resultado": {
+    "sha256": "31de65d48f9d60ade773bdc5924c9effb704194a291911481854542b122ecdf0",
+    "tamano": 485570440
+   },
+   "receta": {
+    "tipo": "personajes-areas",
+    "parametros": {
+     "miembros": [
+      {
+       "miembro": 201,
+       "modelos": [
+        84
+       ]
+      },
+      {
+       "miembro": 234,
+       "modelos": [
+        84
+       ]
+      },
+      {
+       "miembro": 245,
+       "modelos": [
+        84
+       ]
+      },
+      {
+       "miembro": 861,
+       "modelos": [
+        84
+       ]
+      },
+      {
+       "miembro": 894,
+       "modelos": [
+        84
+       ]
+      },
+      {
+       "miembro": 916,
+       "modelos": [
+        84
+       ]
+      },
+      {
+       "miembro": 960,
+       "modelos": [
+        84
+       ]
+      },
+      {
+       "miembro": 2544,
+       "modelos": [
+        84
+       ]
+      },
+      {
+       "miembro": 2555,
+       "modelos": [
+        32
+       ]
+      },
+      {
+       "miembro": 2643,
+       "modelos": [
+        84
+       ]
+      },
+      {
+       "miembro": 2687,
+       "modelos": [
+        84
+       ]
+      },
+      {
+       "miembro": 2709,
+       "modelos": [
+        84
+       ]
+      }
+     ]
+    },
+    "entradas": {
+     "a200": {
+      "de": "volcado",
+      "ruta": "romfs/a/2/0/0",
+      "sha256": "fe42028dfd57f00ab8d01f80fe1a329d9381738c2fd19cee1876b8455b5b233b",
+      "tamano": 74460408
+     }
+    },
+    "intermedio": {
+     "sha256": "cf2e2f7c830527cff94e61e2a02f6e68deafebc2c8b6aaae6831088890f2b999",
+     "tamano": 485536520
+    }
+   },
+   "parche": {
+    "fichero": "romfs_a_0_8_3.xdelta",
+    "sha256": "62af8060f99821a6f9cb2c3f506371fcb6a9f3beb86acb44ab906a0b96d5bd54",
+    "tamano": 145620,
+    "ventana": 536870912
+   },
+   "medida": {
+    "literales": 152808,
+    "copia_base": 485387355,
+    "copia_resultado": 30277
+   }
+  },
+  {
+   "ruta": "romfs/a/0/8/8",
+   "origen": "mod",
+   "base": {
+    "sha256": "211a88a6b59d0345a8a2176b4fd2850a40deb0fddecb2167dfe9c78a2161a047",
+    "tamano": 3322580
+   },
+   "resultado": {
+    "sha256": "211a88a6b59d0345a8a2176b4fd2850a40deb0fddecb2167dfe9c78a2161a047",
+    "tamano": 3322580
+   }
+  },
+  {
+   "ruta": "romfs/a/0/9/2",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "768f058a1ca2d67a4fed301dc4a9281255f62fe31a59a212708b27197f8e3b8b",
+    "tamano": 5125076
+   },
+   "resultado": {
+    "sha256": "9524f979d1b751f080e09a1d5e0bfc9f96d1b568ee6398f282856675ae62c5d7",
+    "tamano": 5139936
+   },
+   "parche": {
+    "fichero": "romfs_a_0_9_2.xdelta",
+    "sha256": "b653dc4e953721f266de02b0b965fa78a8291e8b7db8eee2174316ca7c9493c3",
+    "tamano": 4857,
+    "ventana": 8388608
+   },
+   "medida": {
+    "literales": 1999,
+    "copia_base": 5118328,
+    "copia_resultado": 19609
+   }
+  },
+  {
+   "ruta": "romfs/a/0/9/4",
+   "origen": "mod",
+   "base": {
+    "sha256": "263902dd45e7e5d9bc9ccb469ff34144819043be0b4598439fc14bcf3c45bfa5",
+    "tamano": 2266714724
+   },
+   "resultado": {
+    "sha256": "263902dd45e7e5d9bc9ccb469ff34144819043be0b4598439fc14bcf3c45bfa5",
+    "tamano": 2266714724
+   }
+  },
+  {
+   "ruta": "romfs/a/1/0/3",
+   "origen": "mod",
+   "base": {
+    "sha256": "53c2aa022bfddb4acb296ba42fa8b0d03ff962a5551c2aa55fca02e313685986",
+    "tamano": 604
+   },
+   "resultado": {
+    "sha256": "53c2aa022bfddb4acb296ba42fa8b0d03ff962a5551c2aa55fca02e313685986",
+    "tamano": 604
+   }
+  },
+  {
+   "ruta": "romfs/a/1/0/6",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "2b9ec341c19f6957ba830f0ab913b866d44315587a2a9466c902137089fc3d33",
+    "tamano": 26192
+   },
+   "resultado": {
+    "sha256": "45203a2f56f46991f77ce097a582f0c60c9840ce0057537d81d4780d72ecb9ff",
+    "tamano": 27832
+   },
+   "parche": {
+    "fichero": "romfs_a_1_0_6.xdelta",
+    "sha256": "d4a21dde618557ca7e56c17d10fb8322a090df3dd1e8d4c53020ec17e32db891",
+    "tamano": 560,
+    "ventana": 1048576
+   },
+   "medida": {
+    "literales": 287,
+    "copia_base": 26232,
+    "copia_resultado": 1313
+   }
+  },
+  {
+   "ruta": "romfs/a/1/0/7",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "5191384198bda6ea4c2e5f3fe7b4e0bf6b78ff1b83f79fa9275505fb1419681b",
+    "tamano": 49588
+   },
+   "resultado": {
+    "sha256": "1242815c68ca2b5487c049b0db9b735a596491fc3920db46867f369576e82ee9",
+    "tamano": 58248
+   },
+   "parche": {
+    "fichero": "romfs_a_1_0_7.xdelta",
+    "sha256": "ce2fbcd3ed36eb95b3b46dd469ed860fc3ec4ade502538c14290a1aa73a85f43",
+    "tamano": 3889,
+    "ventana": 1048576
+   },
+   "medida": {
+    "literales": 1942,
+    "copia_base": 49171,
+    "copia_resultado": 7135
+   }
+  },
+  {
+   "ruta": "romfs/a/1/1/8",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "86af96fd6f505d82f360e303f7c799523bac2a1a832d5729643e51b4467f3b62",
+    "tamano": 22896
+   },
+   "resultado": {
+    "sha256": "4b2126565a16ad2042c33a9b43ebe4f33836ac2737683e4f671ee8af1108f85f",
+    "tamano": 22896
+   },
+   "parche": {
+    "fichero": "romfs_a_1_1_8.xdelta",
+    "sha256": "7029ec06ce501848f2f3c27afb65d1d2a000900945ea4d19538e7e7ee5a0a8e0",
+    "tamano": 291,
+    "ventana": 1048576
+   },
+   "medida": {
+    "literales": 68,
+    "copia_base": 22732,
+    "copia_resultado": 96
+   }
+  },
+  {
+   "ruta": "romfs/a/1/2/4",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "75baefb2d81be597075798fa70b7b29240f453809178781ba2c97fe30c6ed31c",
+    "tamano": 446908
+   },
+   "resultado": {
+    "sha256": "717c13a9f18ea825a2539ebdfcb7b3b62b7edf9f0910daa626ac7a9d77375a6d",
+    "tamano": 453568
+   },
+   "parche": {
+    "fichero": "romfs_a_1_2_4.xdelta",
+    "sha256": "9fc32115e13a28daa7b0c42031f3c130e5e16eceb70f7c8be3b87aa0490f57c6",
+    "tamano": 8881,
+    "ventana": 1048576
+   },
+   "medida": {
+    "literales": 9051,
+    "copia_base": 437910,
+    "copia_resultado": 6607
+   }
+  },
+  {
+   "ruta": "romfs/a/1/4/0",
+   "origen": "mod",
+   "base": {
+    "sha256": "728da520716216475f2b7d1f357caf580e22018d070371cad1a3f57e325edea1",
+    "tamano": 133564
+   },
+   "resultado": {
+    "sha256": "728da520716216475f2b7d1f357caf580e22018d070371cad1a3f57e325edea1",
+    "tamano": 133564
+   }
+  },
+  {
+   "ruta": "romfs/a/1/5/6",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "0a86b5497b366e22e87db55db329954716cba2cbc6502c09544291d6501a02a8",
+    "tamano": 46420
+   },
+   "resultado": {
+    "sha256": "6400c71c9eb5b3b445f5d791cba86d03c34992347d2b8b0d8bd8f42454cd0a9f",
+    "tamano": 48740
+   },
+   "parche": {
+    "fichero": "romfs_a_1_5_6.xdelta",
+    "sha256": "d900015916d59adee9efd7523920fe6384cb42af0f329014580702c6fab9a11b",
+    "tamano": 1123,
+    "ventana": 1048576
+   },
+   "medida": {
+    "literales": 2374,
+    "copia_base": 46354,
+    "copia_resultado": 12
+   }
+  },
+  {
+   "ruta": "romfs/a/1/5/9",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "1e9dbda36e2fee0fcc7cddacb6fa3f0ab69d713513915c81b00d503a06ef501a",
+    "tamano": 20284
+   },
+   "resultado": {
+    "sha256": "74a05c5a1398998df3c2cd8123f968e6a00b04b215fb737f64d43baa117fdaa1",
+    "tamano": 23380
+   },
+   "parche": {
+    "fichero": "romfs_a_1_5_9.xdelta",
+    "sha256": "f1f9b576c9259797dfea4ed27fcf679c089c53d25c9c7e7e5581afca209daf93",
+    "tamano": 753,
+    "ventana": 1048576
+   },
+   "medida": {
+    "literales": 182,
+    "copia_base": 20798,
+    "copia_resultado": 2400
+   }
+  },
+  {
+   "ruta": "romfs/a/2/4/4",
+   "origen": "mod",
+   "base": {
+    "sha256": "b73b99d3be2d8fd1476a705d5397118ac676a989d0c643d6eae33e123632b6d0",
+    "tamano": 9067444
+   },
+   "resultado": {
+    "sha256": "b73b99d3be2d8fd1476a705d5397118ac676a989d0c643d6eae33e123632b6d0",
+    "tamano": 9067444
+   }
+  },
+  {
+   "ruta": "romfs/a/2/4/8",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "874347b6bb4ec9ed4bb134fd4ebbff2dd977e3baad3cfc7569597842c21ccc8a",
+    "tamano": 23204
+   },
+   "resultado": {
+    "sha256": "6c673c4c401f2b7ddcddb1ce133ad4af34d5a5a0a0adedaccc4875e2715020f4",
+    "tamano": 28860
+   },
+   "parche": {
+    "fichero": "romfs_a_2_4_8.xdelta",
+    "sha256": "715ab262fb26d063fde4820cf4b41a0c0320d94087e35b481834052a7bd22b06",
+    "tamano": 3928,
+    "ventana": 1048576
+   },
+   "medida": {
+    "literales": 5043,
+    "copia_base": 20123,
+    "copia_resultado": 3694
+   }
+  },
+  {
+   "ruta": "romfs/a/2/5/7",
+   "origen": "mod",
+   "base": {
+    "sha256": "756f43d8e3ea02c0fbbf1f797eab220d1c1a9c07442931944bdfd429198b1e38",
+    "tamano": 694788
+   },
+   "resultado": {
+    "sha256": "756f43d8e3ea02c0fbbf1f797eab220d1c1a9c07442931944bdfd429198b1e38",
+    "tamano": 694788
+   }
+  },
+  {
+   "ruta": "romfs/a/2/7/3",
+   "origen": "parche_volcado",
+   "base": {
+    "sha256": "da4c9f38c402a6ec16ebc7d3b4baf896ab57ed738e8fdd9a751780f9b2b972f8",
+    "tamano": 7200492
+   },
+   "resultado": {
+    "sha256": "1da257580525904ec03b96580cdf4ebd38aeb70133875ede75cc7145f87f8cee",
+    "tamano": 9135888
+   },
+   "receta": {
+    "tipo": "iconos-pokedex",
+    "parametros": {
+     "especies": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      43,
+      44,
+      45,
+      48,
+      49,
+      69,
+      70,
+      71,
+      77,
+      78,
+      83,
+      84,
+      85,
+      95,
+      98,
+      99,
+      100,
+      101,
+      106,
+      107,
+      109,
+      110,
+      111,
+      112,
+      114,
+      116,
+      117,
+      144,
+      145,
+      146,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      175,
+      176,
+      182,
+      183,
+      184,
+      187,
+      188,
+      189,
+      191,
+      192,
+      193,
+      194,
+      195,
+      201,
+      202,
+      203,
+      207,
+      208,
+      211,
+      213,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      230,
+      231,
+      232,
+      234,
+      236,
+      237,
+      243,
+      244,
+      245,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      280,
+      281,
+      282,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      298,
+      300,
+      301,
+      304,
+      305,
+      306,
+      307,
+      308,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      322,
+      323,
+      325,
+      326,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      355,
+      356,
+      358,
+      360,
+      363,
+      364,
+      365,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      441,
+      442,
+      449,
+      450,
+      451,
+      452,
+      453,
+      454,
+      455,
+      459,
+      460,
+      464,
+      465,
+      468,
+      469,
+      472,
+      473,
+      475,
+      477,
+      479,
+      480,
+      481,
+      482,
+      483,
+      484,
+      485,
+      486,
+      487,
+      488,
+      489,
+      490,
+      491,
+      492,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      509,
+      510,
+      511,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      527,
+      528,
+      529,
+      530,
+      531,
+      532,
+      533,
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540,
+      541,
+      542,
+      543,
+      544,
+      545,
+      554,
+      555,
+      556,
+      557,
+      558,
+      561,
+      562,
+      563,
+      574,
+      575,
+      576,
+      577,
+      578,
+      579,
+      580,
+      581,
+      585,
+      586,
+      588,
+      589,
+      590,
+      591,
+      595,
+      596,
+      597,
+      598,
+      599,
+      600,
+      601,
+      602,
+      603,
+      604,
+      607,
+      608,
+      609,
+      610,
+      611,
+      612,
+      613,
+      614,
+      615,
+      616,
+      617,
+      618,
+      626,
+      631,
+      632,
+      633,
+      634,
+      635,
+      638,
+      639,
+      640,
+      641,
+      642,
+      643,
+      644,
+      645,
+      646,
+      647,
+      648,
+      649,
+      650,
+      651,
+      652,
+      653,
+      654,
+      655,
+      656,
+      657,
+      658,
+      659,
+      660,
+      664,
+      665,
+      666,
+      672,
+      673,
+      677,
+      678,
+      679,
+      680,
+      681,
+      682,
+      683,
+      684,
+      685,
+      688,
+      689,
+      694,
+      695,
+      710,
+      711,
+      712,
+      713,
+      716,
+      717,
+      719,
+      720,
+      721,
+      808,
+      809,
+      810,
+      811,
+      812,
+      813,
+      814,
+      815,
+      816,
+      817,
+      818,
+      819,
+      820,
+      821,
+      822,
+      823,
+      824,
+      825,
+      826,
+      827,
+      828,
+      829,
+      830,
+      831,
+      832,
+      833,
+      834,
+      835,
+      836,
+      837,
+      838,
+      839,
+      840,
+      841,
+      842,
+      843,
+      844,
+      845,
+      846,
+      847,
+      848,
+      849,
+      850,
+      851,
+      852,
+      853,
+      854,
+      855,
+      856,
+      857,
+      858,
+      859,
+      860,
+      861,
+      862,
+      863,
+      864,
+      865,
+      866,
+      867,
+      868,
+      869,
+      870,
+      871,
+      872,
+      873,
+      874,
+      875,
+      876,
+      877,
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      884,
+      885,
+      886,
+      887,
+      888,
+      889,
+      890,
+      891,
+      892,
+      893,
+      894,
+      895,
+      896,
+      897,
+      898,
+      899,
+      900,
+      901,
+      902,
+      903,
+      904,
+      905,
+      906,
+      907,
+      908,
+      909,
+      910,
+      911,
+      912,
+      913,
+      914,
+      915,
+      916,
+      917,
+      918,
+      919,
+      920,
+      921,
+      922,
+      923,
+      924,
+      925,
+      926,
+      927,
+      928,
+      929,
+      930,
+      931,
+      932,
+      933,
+      934,
+      935,
+      936,
+      937,
+      938,
+      939,
+      940,
+      941,
+      942,
+      943,
+      944,
+      945,
+      946,
+      947,
+      948,
+      949,
+      950,
+      951,
+      952,
+      953,
+      954,
+      955,
+      956,
+      957,
+      958,
+      959,
+      960,
+      961,
+      962,
+      963,
+      964,
+      965,
+      966,
+      967,
+      968,
+      969,
+      970,
+      971,
+      972,
+      973,
+      974,
+      975,
+      976,
+      977,
+      978,
+      979,
+      980,
+      981,
+      982,
+      983,
+      984,
+      985,
+      986,
+      987,
+      988,
+      989,
+      990,
+      991,
+      992,
+      993,
+      994,
+      995,
+      996,
+      997,
+      998,
+      999,
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023,
+      1024,
+      1025
+     ]
+    },
+    "entradas": {
+     "a244": {
+      "de": "mod",
+      "ruta": "romfs/a/2/4/4",
+      "sha256": "b73b99d3be2d8fd1476a705d5397118ac676a989d0c643d6eae33e123632b6d0",
+      "tamano": 9067444
+     },
+     "a277": {
+      "de": "mod",
+      "ruta": "romfs/a/2/7/7",
+      "sha256": "af39a50a2caa307d2f8d50d246dccc3dd2a8a5b798f7e216f2df61219340e754",
+      "tamano": 24484
+     }
+    },
+    "intermedio": {
+     "sha256": "1da257580525904ec03b96580cdf4ebd38aeb70133875ede75cc7145f87f8cee",
+     "tamano": 9135888
+    }
+   }
+  },
+  {
+   "ruta": "romfs/a/2/7/7",
+   "origen": "mod",
+   "base": {
+    "sha256": "af39a50a2caa307d2f8d50d246dccc3dd2a8a5b798f7e216f2df61219340e754",
+    "tamano": 24484
+   },
+   "resultado": {
+    "sha256": "af39a50a2caa307d2f8d50d246dccc3dd2a8a5b798f7e216f2df61219340e754",
+    "tamano": 24484
+   }
+  },
+  {
+   "ruta": "romfs/a/2/7/8",
+   "origen": "mod",
+   "base": {
+    "sha256": "d497445b063c6c4d54d5ec0dcbfe85aadc28d063944d6c68b3fbe3b75ef5004c",
+    "tamano": 604972
+   },
+   "resultado": {
+    "sha256": "d497445b063c6c4d54d5ec0dcbfe85aadc28d063944d6c68b3fbe3b75ef5004c",
+    "tamano": 604972
+   }
+  },
+  {
+   "ruta": "romfs/a/3/2/6",
+   "origen": "mod",
+   "base": {
+    "sha256": "0836d205050859a20120232a6fe8a5286ea20f8a05acb60d8f08b4566c027dcf",
+    "tamano": 1120976
+   },
+   "resultado": {
+    "sha256": "0836d205050859a20120232a6fe8a5286ea20f8a05acb60d8f08b4566c027dcf",
+    "tamano": 1120976
+   }
+  },
+  {
+   "ruta": "romfs/a/3/3/0",
+   "origen": "mod",
+   "base": {
+    "sha256": "168e2509c8cf877a67fe17f1ea665caf1e29455494c743ec8ee1eec8f3f259e8",
+    "tamano": 14172
+   },
+   "resultado": {
+    "sha256": "168e2509c8cf877a67fe17f1ea665caf1e29455494c743ec8ee1eec8f3f259e8",
+    "tamano": 14172
+   }
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# Paquete de Luna Infinita: el zip de la release no se versiona
+release/
+__pycache__/
+*.pyc

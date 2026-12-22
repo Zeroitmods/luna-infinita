@@ -72,7 +72,7 @@ Detalle, línea de órdenes y qué hacer si algo falla: `kit/INSTRUCCIONES.md` (
 
 ### Permiso del autor del Expansion
 
-El 18-11-2026 pedimos permiso al autor del mod Expansion por mensaje privado en GameBanana y en una Discussion de su repositorio de GitHub (<https://github.com/TheSomewhatUnknownGuy/PokemonUSUMExpansion/discussions/17>). No hubo respuesta, así que Luna Infinita se publica cumpliendo la licencia de su ficha de GameBanana (CC BY-NC-SA 4.0): crédito completo, sin uso comercial y con la misma licencia. Si el autor pide que se retire o que se cambie algo, se hará.
+El 18-11-2026 pedimos permiso al autor del mod Expansion por mensaje privado en GameBanana y en una Discussion de su repositorio de GitHub (<https://github.com/TheSomewhatUnknownGuy/PokemonUSUMExpansion/discussions/17>). El 22-12-2026 contestó en esa Discussion que podemos construir sobre su mod y que la licencia correcta es la de su ficha de GameBanana (CC BY-NC-SA 4.0). Luna Infinita la cumple: crédito completo, sin uso comercial y con la misma licencia.
 
 ### Licencia / License
 
@@ -163,7 +163,7 @@ python parches.py aplicar --volcado "D:\UltraMoon\romfs" --mod "D:\Expansion" --
 
 ### Permission from the Expansion's author
 
-On 18 November 2026 we asked the Expansion mod's author for permission, by private message on GameBanana and in a Discussion on their GitHub repository (<https://github.com/TheSomewhatUnknownGuy/PokemonUSUMExpansion/discussions/17>). There was no answer, so Infinite Moon is published following the license of their GameBanana page (CC BY-NC-SA 4.0): full credit, no commercial use and the same license. If the author asks for it to be taken down or for anything to be changed, it will be.
+On 18 November 2026 we asked the Expansion mod's author for permission, by private message on GameBanana and in a Discussion on their GitHub repository (<https://github.com/TheSomewhatUnknownGuy/PokemonUSUMExpansion/discussions/17>). On 22 December 2026 they replied in that Discussion that it is fine to build upon the mod and that the license of their GameBanana page (CC BY-NC-SA 4.0) is the correct one. Infinite Moon follows it: full credit, no commercial use and the same license.
 
 ### License / Licencia
 
